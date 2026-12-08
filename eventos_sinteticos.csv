@@ -1,0 +1,14 @@
+instante_utc,host,processo_id,processo,evento,objeto
+2026-01-15T12:00:05Z,estacao-a,p100,processo-a,alteracao_documento,fatura-demo.txt
+2026-01-15T12:00:10Z,estacao-a,p100,processo-a,alteracao_documento,relatorio-demo.txt
+2026-01-15T12:00:15Z,estacao-a,p100,processo-a,alteracao_documento,inventario-demo.txt
+2026-01-15T12:00:20Z,estacao-a,p100,processo-a,aviso_ficticio,AVISO-DE-EXERCICIO.txt
+2026-01-15T12:01:05Z,estacao-b,p200,processo-b,entrada_teclado,evento-de-acesso-ficticio
+2026-01-15T12:01:10Z,estacao-b,p200,processo-b,gravacao_log,atividade-demo.txt
+2026-01-15T12:01:15Z,estacao-b,p200,processo-b,saida_bloqueada,destino.example
+2026-01-15T12:02:05Z,estacao-a,p300,editor-conhecido,alteracao_documento,minuta-a.txt
+2026-01-15T12:02:10Z,estacao-a,p300,editor-conhecido,alteracao_documento,minuta-b.txt
+2026-01-15T12:02:15Z,estacao-a,p300,editor-conhecido,alteracao_documento,minuta-c.txt
+2026-01-15T12:03:05Z,estacao-b,p400,acessibilidade,entrada_teclado,evento-de-acesso-ficticio
+2026-01-15T12:03:10Z,estacao-b,p500,outro-processo,gravacao_log,aplicativo-demo.txt
+2026-01-15T12:03:15Z,estacao-b,p500,outro-processo,saida_bloqueada,outro-destino.example

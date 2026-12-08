@@ -1,0 +1,4 @@
+Eventos analisados: 13
+2026-01-15 12:00 UTC | estacao-a | processo-a (p100) | Ransomware: 3 documentos distintos e aviso fictício.
+2026-01-15 12:01 UTC | estacao-b | processo-b (p200) | Keylogger: acesso a entrada, gravação local e saída bloqueada.
+Alertas emitidos: 2
